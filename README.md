@@ -15,11 +15,11 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 | Line | Latest build | Status | Webhook | Checked | Report |
 | --- | --- | --- | --- | --- | --- |
 | v2.17 | [`v2.17.0-c9aa0cc-head`](reports/v2.17/v2.17.0-c9aa0cc-head.md) | ⚠️ 3 mismatches | `v0.12.1` | 2026-11-30 | [open](reports/v2.17/v2.17.0-c9aa0cc-head.md) |
-| v2.16 | [`v2.16.0-f8f1c1d-head`](reports/v2.16/v2.16.0-f8f1c1d-head.md) | ⚠️ 2 mismatches | `v0.12.1` | 2026-11-30 | [open](reports/v2.16/v2.16.0-f8f1c1d-head.md) |
-| v2.15 | [`v2.15.4-f464254-head`](reports/v2.15/v2.15.4-f464254-head.md) | ⚠️ 2 mismatches | `v0.11.5` | 2026-11-30 | [open](reports/v2.15/v2.15.4-f464254-head.md) |
-| v2.14 | [`v2.14.8-24161ff-head`](reports/v2.14/v2.14.8-24161ff-head.md) | ✅ Clean | `v0.10.14` | 2026-11-30 | [open](reports/v2.14/v2.14.8-24161ff-head.md) |
-| v2.13 | [`v2.13.12-2fdf5a2-head`](reports/v2.13/v2.13.12-2fdf5a2-head.md) | ✅ Clean | `v0.9.12` | 2026-11-26 | [open](reports/v2.13/v2.13.12-2fdf5a2-head.md) |
-| v2.12 | [`v2.12.16-2942016-head`](reports/v2.12/v2.12.16-2942016-head.md) | ✅ Clean | `v0.8.13` | 2026-11-26 | [open](reports/v2.12/v2.12.16-2942016-head.md) |
+| v2.16 | [`v2.16.0-bd669f6-head`](reports/v2.16/v2.16.0-bd669f6-head.md) | ⚠️ 2 mismatches | `v0.12.1` | 2026-12-01 | [open](reports/v2.16/v2.16.0-bd669f6-head.md) |
+| v2.15 | [`v2.15.4-c952c52-head`](reports/v2.15/v2.15.4-c952c52-head.md) | ⚠️ 2 mismatches | `v0.11.5` | 2026-12-01 | [open](reports/v2.15/v2.15.4-c952c52-head.md) |
+| v2.14 | [`v2.14.8-5919389-head`](reports/v2.14/v2.14.8-5919389-head.md) | ✅ Clean | `v0.10.14` | 2026-12-01 | [open](reports/v2.14/v2.14.8-5919389-head.md) |
+| v2.13 | [`v2.13.12-8d9a147-head`](reports/v2.13/v2.13.12-8d9a147-head.md) | ✅ Clean | `v0.9.12` | 2026-12-01 | [open](reports/v2.13/v2.13.12-8d9a147-head.md) |
+| v2.12 | [`v2.12.16-6a8db08-head`](reports/v2.12/v2.12.16-6a8db08-head.md) | ✅ Clean | `v0.8.13` | 2026-12-01 | [open](reports/v2.12/v2.12.16-6a8db08-head.md) |
 | v2.11 | [`v2.11.19-e6836a0-head`](reports/v2.11/v2.11.19-e6836a0-head.md) | ✅ Clean | `v0.7.13` | 2026-10-30 | [open](reports/v2.11/v2.11.19-e6836a0-head.md) |
 
 ### Alphas
@@ -35,16 +35,16 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 
 ## Recent runs
 
+- 2026-12-01 · `prime-head` · [`v2.13.12-8d9a147-head`](reports/v2.13/v2.13.12-8d9a147-head.md) · ✅ Clean
+- 2026-12-01 · `prime-head` · [`v2.16.0-bd669f6-head`](reports/v2.16/v2.16.0-bd669f6-head.md) · ⚠️ 2 mismatches
+- 2026-12-01 · `prime-head` · [`v2.14.8-5919389-head`](reports/v2.14/v2.14.8-5919389-head.md) · ✅ Clean
+- 2026-12-01 · `prime-head` · [`v2.12.16-6a8db08-head`](reports/v2.12/v2.12.16-6a8db08-head.md) · ✅ Clean
+- 2026-12-01 · `prime-head` · [`v2.15.4-c952c52-head`](reports/v2.15/v2.15.4-c952c52-head.md) · ⚠️ 2 mismatches
 - 2026-11-30 · `prime-head` · [`v2.17.0-c9aa0cc-head`](reports/v2.17/v2.17.0-c9aa0cc-head.md) · ⚠️ 3 mismatches
 - 2026-11-30 · `prime-head` · [`v2.14.8-24161ff-head`](reports/v2.14/v2.14.8-24161ff-head.md) · ✅ Clean
 - 2026-11-30 · `prime-head` · [`v2.16.0-f8f1c1d-head`](reports/v2.16/v2.16.0-f8f1c1d-head.md) · ⚠️ 2 mismatches
 - 2026-11-30 · `prime-head` · [`v2.15.4-f464254-head`](reports/v2.15/v2.15.4-f464254-head.md) · ⚠️ 2 mismatches
 - 2026-11-27 · `prime-head` · [`v2.17.0-2ea967d-head`](reports/v2.17/v2.17.0-2ea967d-head.md) · ⚠️ 3 mismatches
-- 2026-11-27 · `prime-head` · [`v2.16.0-c76e033-head`](reports/v2.16/v2.16.0-c76e033-head.md) · ⚠️ 2 mismatches
-- 2026-11-27 · `prime-head` · [`v2.17.0-8403ffa-head`](reports/v2.17/v2.17.0-8403ffa-head.md) · ⚠️ 3 mismatches
-- 2026-11-26 · `prime-head` · [`v2.17.0-2a2b9fe-head`](reports/v2.17/v2.17.0-2a2b9fe-head.md) · ⚠️ 3 mismatches
-- 2026-11-26 · `prime-head` · [`v2.15.4-e486f88-head`](reports/v2.15/v2.15.4-e486f88-head.md) · ⚠️ 2 mismatches
-- 2026-11-26 · `prime-head` · [`v2.13.12-2fdf5a2-head`](reports/v2.13/v2.13.12-2fdf5a2-head.md) · ✅ Clean
 
 
 <!-- AUTO:DASHBOARD:END -->
