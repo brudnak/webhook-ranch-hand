@@ -2,10 +2,11 @@
 
 # v2.14 reports
 
-118 report(s) for release line v2.14.
+119 report(s) for release line v2.14.
 
 | Build | Stream | Rancher date | Source | Status | Webhook | Webhook date | Checked | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `v2.14.8-84c9eaf-head` | `prime-head` | 2026-12-04 | Image built | ⚠️ 4 mismatches | `v0.10.14` | 2026-11-24 | 2026-12-04 | [open](v2.14.8-84c9eaf-head.md) |
 | `v2.14.8-5919389-head` | `prime-head` | 2026-12-01 | Image built | ✅ Clean | `v0.10.14` | 2026-11-24 | 2026-12-01 | [open](v2.14.8-5919389-head.md) |
 | `v2.14.8-24161ff-head` | `prime-head` | 2026-11-30 | Image built | ✅ Clean | `v0.10.14` | 2026-11-24 | 2026-11-30 | [open](v2.14.8-24161ff-head.md) |
 | `v2.14.8-5739c20-head` | `prime-head` | 2026-11-25 | Image built | ✅ Clean | `v0.10.14` | 2026-11-24 | 2026-11-25 | [open](v2.14.8-5739c20-head.md) |
