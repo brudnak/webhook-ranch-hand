@@ -15,7 +15,7 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 | Line | Latest build | Status | Webhook | Checked | Report |
 | --- | --- | --- | --- | --- | --- |
 | v2.17 | [`v2.17.0-1223ff5-head`](reports/v2.17/v2.17.0-1223ff5-head.md) | ⚠️ 8 mismatches | `v0.12.2-rc.1` | 2026-12-09 | [open](reports/v2.17/v2.17.0-1223ff5-head.md) |
-| v2.16 | [`v2.16.1-d323116-head`](reports/v2.16/v2.16.1-d323116-head.md) | ⚠️ 2 mismatches | `v0.12.2-rc.1` | 2026-12-09 | [open](reports/v2.16/v2.16.1-d323116-head.md) |
+| v2.16 | [`v2.16.1-7595f3e-head`](reports/v2.16/v2.16.1-7595f3e-head.md) | ⚠️ 2 mismatches | `v0.12.2-rc.1` | 2026-12-09 | [open](reports/v2.16/v2.16.1-7595f3e-head.md) |
 | v2.15 | [`v2.15.5-f5beaf2-head`](reports/v2.15/v2.15.5-f5beaf2-head.md) | ⚠️ 9 mismatches | `v0.11.5` | 2026-12-09 | [open](reports/v2.15/v2.15.5-f5beaf2-head.md) |
 | v2.14 | [`v2.14.9-a6e6a99-head`](reports/v2.14/v2.14.9-a6e6a99-head.md) | ⚠️ 7 mismatches | `v0.10.14` | 2026-12-09 | [open](reports/v2.14/v2.14.9-a6e6a99-head.md) |
 | v2.13 | [`v2.13.13-c3d4d99-head`](reports/v2.13/v2.13.13-c3d4d99-head.md) | ⚠️ 7 mismatches | `v0.9.12` | 2026-12-09 | [open](reports/v2.13/v2.13.13-c3d4d99-head.md) |
@@ -35,6 +35,7 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 
 ## Recent runs
 
+- 2026-12-09 · `prime-head` · [`v2.16.1-7595f3e-head`](reports/v2.16/v2.16.1-7595f3e-head.md) · ⚠️ 2 mismatches
 - 2026-12-09 · `prime-head` · [`v2.16.1-d323116-head`](reports/v2.16/v2.16.1-d323116-head.md) · ⚠️ 2 mismatches
 - 2026-12-09 · `prime-head` · [`v2.12.17-32bf360-head`](reports/v2.12/v2.12.17-32bf360-head.md) · ⚠️ 1 mismatch
 - 2026-12-09 · `prime-head` · [`v2.17.0-1223ff5-head`](reports/v2.17/v2.17.0-1223ff5-head.md) · ⚠️ 8 mismatches
@@ -44,7 +45,6 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 - 2026-12-09 · `prime-head` · [`v2.14.9-a6e6a99-head`](reports/v2.14/v2.14.9-a6e6a99-head.md) · ⚠️ 7 mismatches
 - 2026-12-09 · `prime-head` · [`v2.12.17-2875e9a-head`](reports/v2.12/v2.12.17-2875e9a-head.md) · ⚠️ 6 mismatches
 - 2026-12-09 · `prime-head` · [`v2.15.5-f5beaf2-head`](reports/v2.15/v2.15.5-f5beaf2-head.md) · ⚠️ 9 mismatches
-- 2026-12-09 · `prime-head` · [`v2.16.0-d0c4b5b-head`](reports/v2.16/v2.16.0-d0c4b5b-head.md) · ⚠️ 8 mismatches
 
 
 <!-- AUTO:DASHBOARD:END -->
