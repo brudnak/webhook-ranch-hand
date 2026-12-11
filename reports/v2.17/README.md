@@ -2,10 +2,11 @@
 
 # v2.17 reports
 
-37 report(s) for release line v2.17.
+38 report(s) for release line v2.17.
 
 | Build | Stream | Rancher date | Source | Status | Webhook | Webhook date | Checked | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `v2.17.0-59c018d-head` | `prime-head` | 2026-12-11 | Image built | ⚠️ 7 mismatches | `v0.12.2-rc.2` | 2026-12-10 | 2026-12-11 | [open](v2.17.0-59c018d-head.md) |
 | `v2.17.0-d366fe4-head` | `prime-head` | 2026-12-11 | Image built | ⚠️ 7 mismatches | `v0.12.2-rc.2` | 2026-12-10 | 2026-12-11 | [open](v2.17.0-d366fe4-head.md) |
 | `v2.17.0-dd9c6f7-head` | `prime-head` | 2026-12-10 | Image built | ⚠️ 8 mismatches | `v0.12.2-rc.1` | 2026-12-09 | 2026-12-10 | [open](v2.17.0-dd9c6f7-head.md) |
 | `v2.17.0-6591cb2-head` | `prime-head` | 2026-12-09 | Image built | ⚠️ 8 mismatches | `v0.12.2-rc.1` | 2026-12-09 | 2026-12-10 | [open](v2.17.0-6591cb2-head.md) |
