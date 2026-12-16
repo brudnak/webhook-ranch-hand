@@ -2,10 +2,11 @@
 
 # v2.13 reports
 
-122 report(s) for release line v2.13.
+123 report(s) for release line v2.13.
 
 | Build | Stream | Rancher date | Source | Status | Webhook | Webhook date | Checked | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `v2.13.13-c514fea-head` | `prime-head` | 2026-12-16 | Image built | ✅ Clean | `v0.9.14` | 2026-12-15 | 2026-12-16 | [open](v2.13.13-c514fea-head.md) |
 | `v2.13.13-75b8e7f-head` | `prime-head` | 2026-12-16 | Image built | ✅ Clean | `v0.9.14` | 2026-12-15 | 2026-12-16 | [open](v2.13.13-75b8e7f-head.md) |
 | `v2.13.13-6610c45-head` | `prime-head` | 2026-12-15 | Image built | ✅ Clean | `v0.9.14-rc.1` | - | 2026-12-15 | [open](v2.13.13-6610c45-head.md) |
 | `v2.13.13-5ef658a-head` | `prime-head` | 2026-12-15 | Image built | ✅ Clean | `v0.9.13` | 2026-12-14 | 2026-12-15 | [open](v2.13.13-5ef658a-head.md) |
