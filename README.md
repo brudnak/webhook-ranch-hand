@@ -14,8 +14,8 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 
 | Line | Latest build | Status | Webhook | Checked | Report |
 | --- | --- | --- | --- | --- | --- |
-| v2.17 | [`v2.17.0-1261df0-head`](reports/v2.17/v2.17.0-1261df0-head.md) | ⚠️ 7 mismatches | `v0.12.2-rc.2` | 2026-12-22 | [open](reports/v2.17/v2.17.0-1261df0-head.md) |
-| v2.16 | [`v2.16.2-de581b1-head`](reports/v2.16/v2.16.2-de581b1-head.md) | ⚠️ 2 mismatches | `v0.12.3` | 2026-12-22 | [open](reports/v2.16/v2.16.2-de581b1-head.md) |
+| v2.17 | [`v2.17.0-9b3a67d-head`](reports/v2.17/v2.17.0-9b3a67d-head.md) | ⚠️ 7 mismatches | `v0.12.2-rc.2` | 2026-12-23 | [open](reports/v2.17/v2.17.0-9b3a67d-head.md) |
+| v2.16 | [`v2.16.2-11e368f-head`](reports/v2.16/v2.16.2-11e368f-head.md) | ⚠️ 2 mismatches | `v0.12.3` | 2026-12-23 | [open](reports/v2.16/v2.16.2-11e368f-head.md) |
 | v2.15 | [`v2.15.6-27fc2a3-head`](reports/v2.15/v2.15.6-27fc2a3-head.md) | ⚠️ 2 mismatches | `v0.11.7` | 2026-12-18 | [open](reports/v2.15/v2.15.6-27fc2a3-head.md) |
 | v2.14 | [`v2.14.10-a4384b4-head`](reports/v2.14/v2.14.10-a4384b4-head.md) | ✅ Clean | `v0.10.16` | 2026-12-21 | [open](reports/v2.14/v2.14.10-a4384b4-head.md) |
 | v2.13 | [`v2.13.14-50724dd-head`](reports/v2.13/v2.13.14-50724dd-head.md) | ✅ Clean | `v0.9.14` | 2026-12-18 | [open](reports/v2.13/v2.13.14-50724dd-head.md) |
@@ -35,6 +35,8 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 
 ## Recent runs
 
+- 2026-12-23 · `prime-head` · [`v2.16.2-11e368f-head`](reports/v2.16/v2.16.2-11e368f-head.md) · ⚠️ 2 mismatches
+- 2026-12-23 · `prime-head` · [`v2.17.0-9b3a67d-head`](reports/v2.17/v2.17.0-9b3a67d-head.md) · ⚠️ 7 mismatches
 - 2026-12-22 · `prime-head` · [`v2.17.0-1261df0-head`](reports/v2.17/v2.17.0-1261df0-head.md) · ⚠️ 7 mismatches
 - 2026-12-22 · `prime-head` · [`v2.17.0-8c3892e-head`](reports/v2.17/v2.17.0-8c3892e-head.md) · ⚠️ 7 mismatches
 - 2026-12-22 · `prime-head` · [`v2.16.2-de581b1-head`](reports/v2.16/v2.16.2-de581b1-head.md) · ⚠️ 2 mismatches
@@ -43,8 +45,6 @@ _Prime head labels use a seven-character SHA on this page; open a report for the
 - 2026-12-21 · `prime-head` · [`v2.17.0-47893d6-head`](reports/v2.17/v2.17.0-47893d6-head.md) · ⚠️ 7 mismatches
 - 2026-12-18 · `prime-head` · [`v2.16.2-cb3e480-head`](reports/v2.16/v2.16.2-cb3e480-head.md) · ⚠️ 2 mismatches
 - 2026-12-18 · `prime-head` · [`v2.13.14-50724dd-head`](reports/v2.13/v2.13.14-50724dd-head.md) · ✅ Clean
-- 2026-12-18 · `prime-head` · [`v2.15.6-27fc2a3-head`](reports/v2.15/v2.15.6-27fc2a3-head.md) · ⚠️ 2 mismatches
-- 2026-12-18 · `prime-head` · [`v2.14.10-1693a69-head`](reports/v2.14/v2.14.10-1693a69-head.md) · ✅ Clean
 
 
 <!-- AUTO:DASHBOARD:END -->
